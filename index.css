@@ -254,6 +254,25 @@ section.video .flex {
 
 /* Responsivo */
 @media screen and (max-width: 1020px) {
+  
+   .logo-mobile {
+    width: 100%;
+    padding: 20px 8%;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  .logo-mobile img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+  }
+  
+  
+  
   .flex {
     flex-direction: column;
   }
