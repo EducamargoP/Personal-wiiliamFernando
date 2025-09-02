@@ -52,5 +52,3 @@ Código
 
 📌 Licença
 Este projeto é de uso pessoal e profissional de William Fernando. Todos os direitos reservados © 2025.
-
-
